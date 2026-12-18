@@ -69,7 +69,7 @@ export const VideoComparePair: React.FC<VideoComparePairProps> = ({
             onClick={() => setPlaying((p) => !p)}
             className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-2.5 py-1 text-[10px] font-medium text-white/80 hover:border-white/30 hover:text-white transition-colors cursor-pointer"
           >
-            {playing ? <Pause className="h-3 w-3 text-[#d4ff2e]" /> : <Play className="h-3 w-3 text-[#d4ff2e]" />}
+            {playing ? <Pause className="h-3 w-3 text-[#00e5ff]" /> : <Play className="h-3 w-3 text-[#00e5ff]" />}
             <span>{playing ? 'Playing' : 'Paused'}</span>
           </button>
           <span className="font-mono text-[10px] text-white/45">
@@ -106,7 +106,7 @@ export const VideoComparePair: React.FC<VideoComparePairProps> = ({
       {mode === 'side' ? (
         <div className="grid grid-cols-2 gap-3 sm:gap-4">
           {/* Before Card */}
-          <div className="group relative aspect-[9/16] overflow-hidden rounded-2xl border border-white/12 bg-[#0d0d0e]">
+          <div className="group relative aspect-[9/16] overflow-hidden rounded-2xl border border-white/12 bg-[#0b101b]">
             {renderMedia(beforeSrc, `${beforeLabel} reel clip`)}
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/35" />
             <div className="absolute top-3 left-3">
@@ -126,7 +126,7 @@ export const VideoComparePair: React.FC<VideoComparePairProps> = ({
           </div>
 
           {/* After Card */}
-          <div className="group relative aspect-[9/16] overflow-hidden rounded-2xl border border-[#d4ff2e]/35 bg-[#0d0d0e] shadow-[0_24px_70px_-28px_rgba(212,255,46,0.35)]">
+          <div className="group relative aspect-[9/16] overflow-hidden rounded-2xl border border-[#00e5ff]/40 bg-[#0b101b] shadow-[0_24px_70px_-28px_rgba(0,229,255,0.38)]">
             {renderMedia(afterSrc, `${afterLabel} AI output clip`, true)}
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/35" />
             <div className="absolute top-3 left-3">
@@ -143,7 +143,7 @@ export const VideoComparePair: React.FC<VideoComparePairProps> = ({
             <div className="absolute inset-x-3 bottom-3">
               <div className="h-[2px] w-full overflow-hidden rounded-full bg-white/20">
                 <div
-                  className="h-full bg-[#d4ff2e] transition-[width] duration-100"
+                  className="h-full bg-[#00e5ff] transition-[width] duration-100"
                   style={{ width: `${progress}%` }}
                 />
               </div>
@@ -151,7 +151,7 @@ export const VideoComparePair: React.FC<VideoComparePairProps> = ({
           </div>
         </div>
       ) : (
-        <div className="relative mx-auto aspect-[9/16] max-w-[330px] overflow-hidden rounded-2xl border border-[#d4ff2e]/35 bg-[#0d0d0e] select-none shadow-[0_24px_70px_-28px_rgba(212,255,46,0.35)]">
+        <div className="relative mx-auto aspect-[9/16] max-w-[330px] overflow-hidden rounded-2xl border border-[#00e5ff]/40 bg-[#0b101b] select-none shadow-[0_24px_70px_-28px_rgba(0,229,255,0.38)]">
           {/* Base After Media */}
           {renderMedia(afterSrc, afterLabel)}
 
@@ -165,10 +165,10 @@ export const VideoComparePair: React.FC<VideoComparePairProps> = ({
 
           {/* Divider line */}
           <div
-            className="pointer-events-none absolute inset-y-0 w-[2px] bg-[#d4ff2e] shadow-[0_0_14px_#d4ff2e]"
+            className="pointer-events-none absolute inset-y-0 w-[2px] bg-[#00e5ff] shadow-[0_0_14px_#00e5ff]"
             style={{ left: `${splitPos}%` }}
           >
-            <div className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 h-8 w-8 rounded-full border border-[#d4ff2e] bg-black/85 backdrop-blur flex items-center justify-center text-[10px] font-bold text-[#d4ff2e]">
+            <div className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 h-8 w-8 rounded-full border border-[#00e5ff] bg-[#05070d]/85 backdrop-blur flex items-center justify-center text-[10px] font-bold text-[#00e5ff]">
               ↔
             </div>
           </div>
@@ -196,7 +196,7 @@ export const VideoComparePair: React.FC<VideoComparePairProps> = ({
           <div className="pointer-events-none absolute inset-x-3 bottom-3 z-10">
             <div className="h-[2px] w-full overflow-hidden rounded-full bg-white/20">
               <div
-                className="h-full bg-[#d4ff2e] transition-[width] duration-100"
+                className="h-full bg-[#00e5ff] transition-[width] duration-100"
                 style={{ width: `${progress}%` }}
               />
             </div>

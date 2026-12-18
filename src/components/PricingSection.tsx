@@ -107,7 +107,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({
               More HD Reels on every plan. Clips up to 15 seconds now use far fewer credits, with UPI AutoPay support.
             </p>
           </div>
-          <span className="text-[11px] font-medium text-[#d4ff2e] shrink-0">GST inclusive · INR</span>
+          <span className="text-[11px] font-medium text-[#00e5ff] shrink-0">GST inclusive · INR</span>
         </div>
 
         {paymentSuccess && (
@@ -175,7 +175,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({
                   <ul className="mt-6 space-y-2.5">
                     {plan.features.map((feat) => (
                       <li key={feat} className="flex items-start gap-2.5 text-[13px] text-white/75">
-                        <Check className="h-4 w-4 text-[#d4ff2e] shrink-0 mt-0.5" />
+                        <Check className="h-4 w-4 text-[#00e5ff] shrink-0 mt-0.5" />
                         <span>{feat}</span>
                       </li>
                     ))}
@@ -222,7 +222,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({
             </div>
             <div className="grid sm:grid-cols-2 gap-3">
               <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
-                <div className="h-label text-[10px] text-[#d4ff2e]">UP TO 15 SEC</div>
+                <div className="h-label text-[10px] text-[#00e5ff]">UP TO 15 SEC</div>
                 <div className="mt-2 space-y-1 text-[13px] text-white/85">
                   <div>HD · <span className="font-semibold text-white">3 credits/sec</span></div>
                   <div>Full HD · <span className="font-semibold text-white">6 credits/sec</span></div>
@@ -318,7 +318,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({
               <X className="h-4 w-4" />
             </button>
 
-            <div className="h-label text-[10px] text-[#d4ff2e]">RAZORPAY INDIA · DEMO PREVIEW</div>
+            <div className="h-label text-[10px] text-[#00e5ff]">RAZORPAY INDIA · DEMO PREVIEW</div>
             <h3 className="h-section text-2xl text-white mt-1.5">
               {checkoutTarget.type === 'plan'
                 ? `${checkoutTarget.item.name} Plan`
@@ -333,8 +333,8 @@ export const PricingSection: React.FC<PricingSectionProps> = ({
                 <label className="block h-label text-[10px] text-white/60 mb-1.5">
                   UPI ID (GPAY / PHONEPE / PAYTM)
                 </label>
-                <div className="flex items-center gap-2 rounded-xl border border-white/15 bg-black px-3.5 h-11">
-                  <IndianRupee className="h-4 w-4 text-[#d4ff2e]" />
+                <div className="flex items-center gap-2 rounded-xl border border-white/15 bg-[#05070d] px-3.5 h-11">
+                  <IndianRupee className="h-4 w-4 text-[#00e5ff]" />
                   <input
                     type="text"
                     required

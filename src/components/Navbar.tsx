@@ -42,7 +42,7 @@ export const Navbar: React.FC = () => {
   return (
     <div className="sticky top-0 z-50">
       {/* Top Marquee Banner */}
-      <div className="border-b border-white/10 bg-[#070708] overflow-hidden">
+      <div className="border-b border-white/10 bg-[#070a12] overflow-hidden">
         <div className="animate-marquee py-1.5 items-center">
           {marqueeRepeat.map((item, idx) => (
             <div key={idx} className="inline-flex items-center shrink-0">
@@ -51,7 +51,7 @@ export const Navbar: React.FC = () => {
               </span>
               <svg
                 viewBox="0 0 24 24"
-                className="h-3 w-3 text-[#d4ff2e] shrink-0"
+                className="h-3 w-3 text-[#00e5ff] shrink-0"
                 fill="currentColor"
                 aria-hidden="true"
               >
@@ -64,12 +64,12 @@ export const Navbar: React.FC = () => {
 
       {/* Main Header */}
       <header
-        className="relative border-b border-white/10 bg-black/80 backdrop-blur-xl"
+        className="relative border-b border-white/10 bg-[#05070d]/85 backdrop-blur-xl"
         onMouseLeave={handleMouseLeave}
       >
         <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-5">
           <div className="flex items-center gap-8">
-            <Link to="/" aria-label="Ride FX India Home" className="shrink-0">
+            <Link to="/" aria-label="VideoFX India Home" className="shrink-0">
               <Logo size="sm" />
             </Link>
 
@@ -137,7 +137,7 @@ export const Navbar: React.FC = () => {
                   to="/app/background-swap"
                   className="hidden sm:inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] px-3 h-9 text-[11px] font-display-btn text-white hover:bg-white/[0.08] transition-colors"
                 >
-                  <Sparkles className="h-3.5 w-3.5 text-[#d4ff2e]" />
+                  <Sparkles className="h-3.5 w-3.5 text-[#00e5ff]" />
                   Studio · {user.credits} cr
                 </Link>
                 <button
@@ -180,7 +180,7 @@ export const Navbar: React.FC = () => {
         {openMenu === 'video' && (
           <div
             onMouseEnter={() => handleMouseEnter('video')}
-            className="hidden lg:block absolute left-0 right-0 top-full border-b border-white/12 bg-[#070708] shadow-[0_28px_80px_rgba(0,0,0,0.95)]"
+            className="hidden lg:block absolute left-0 right-0 top-full border-b border-white/12 bg-[#080c16] shadow-[0_28px_80px_rgba(0,0,0,0.95)]"
           >
             <div className="mx-auto grid max-w-[1440px] grid-cols-[1.5fr_1fr] gap-6 p-6">
               <div className="flex flex-col justify-between gap-5">
@@ -200,7 +200,7 @@ export const Navbar: React.FC = () => {
                         />
                         <div className="min-w-0">
                           <div className="flex items-center gap-2">
-                            <span className="text-[13px] font-semibold text-white group-hover:text-[#d4ff2e] transition-colors">
+                            <span className="text-[13px] font-semibold text-white group-hover:text-[#00e5ff] transition-colors">
                               {tool.name}
                             </span>
                             {tool.badge && (
@@ -249,14 +249,14 @@ export const Navbar: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/20" />
                 <div className="relative z-10">
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="h-label text-[10px] text-[#d4ff2e]">FEATURED</span>
+                    <span className="h-label text-[10px] text-[#00e5ff]">FEATURED</span>
                     <span className="h-label text-[9px] px-1.5 py-0.5 rounded border border-white/30 text-white">
                       TOP
                     </span>
                   </div>
                   <div className="flex items-center justify-between">
                     <h3 className="h-section text-xl text-white">Background Swap</h3>
-                    <ArrowUpRight className="h-4 w-4 text-[#d4ff2e] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <ArrowUpRight className="h-4 w-4 text-[#00e5ff] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </div>
                   <p className="text-[12px] text-white/75 mt-1.5 leading-relaxed">
                     Upload a clip of your bike, scooter or car and pick where you want it. We swap the background and keep everything else.
@@ -271,7 +271,7 @@ export const Navbar: React.FC = () => {
         {openMenu === 'image' && (
           <div
             onMouseEnter={() => handleMouseEnter('image')}
-            className="hidden lg:block absolute left-0 right-0 top-full border-b border-white/12 bg-[#070708] shadow-[0_28px_80px_rgba(0,0,0,0.95)]"
+            className="hidden lg:block absolute left-0 right-0 top-full border-b border-white/12 bg-[#080c16] shadow-[0_28px_80px_rgba(0,0,0,0.95)]"
           >
             <div className="mx-auto grid max-w-[1440px] grid-cols-[1.5fr_1fr] gap-6 p-6">
               <div className="flex flex-col justify-between gap-5">
@@ -291,7 +291,7 @@ export const Navbar: React.FC = () => {
                         />
                         <div>
                           <div className="flex items-center gap-2">
-                            <span className="text-[13px] font-semibold text-white group-hover:text-[#d4ff2e] transition-colors">
+                            <span className="text-[13px] font-semibold text-white group-hover:text-[#00e5ff] transition-colors">
                               {tool.name}
                             </span>
                             {tool.badge && (
@@ -334,12 +334,12 @@ export const Navbar: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-black/15" />
                 <div className="relative z-10">
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="h-label text-[10px] text-[#d4ff2e]">FEATURED</span>
+                    <span className="h-label text-[10px] text-[#00e5ff]">FEATURED</span>
                     <span className="h-label text-[9px] px-1.5 py-0.5 rounded bg-white text-black">NEW</span>
                   </div>
                   <div className="flex items-center justify-between">
                     <h3 className="h-section text-xl text-white">Image Generator</h3>
-                    <ArrowUpRight className="h-4 w-4 text-[#d4ff2e] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <ArrowUpRight className="h-4 w-4 text-[#00e5ff] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </div>
                   <p className="text-[12px] text-white/75 mt-1.5 leading-relaxed">
                     Type what you want, or upload a photo to edit. Great for creating Indian highway &amp; mountain backdrops for Background Swap.
@@ -352,7 +352,7 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Drawer */}
         {mobileOpen && (
-          <div className="lg:hidden border-t border-white/10 bg-[#070708] px-5 py-5 space-y-5 max-h-[82vh] overflow-y-auto">
+          <div className="lg:hidden border-t border-white/10 bg-[#080c16] px-5 py-5 space-y-5 max-h-[82vh] overflow-y-auto">
             <div>
               <div className="h-label text-[10px] text-white/45 mb-2.5">Video</div>
               <div className="space-y-2">

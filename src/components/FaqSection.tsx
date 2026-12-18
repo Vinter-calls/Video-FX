@@ -23,7 +23,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ items, title = 'FAQ' }) 
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-medium text-white select-none">
                 <span>{item.q}</span>
-                <Plus className="h-4 w-4 text-white/60 shrink-0 transition-transform duration-200 group-open:rotate-45 group-open:text-[#d4ff2e]" />
+                <Plus className="h-4 w-4 text-white/60 shrink-0 transition-transform duration-200 group-open:rotate-45 group-open:text-[#00e5ff]" />
               </summary>
               <p className="mt-3 text-[13.5px] leading-relaxed text-white/65 pr-6">
                 {item.a}
@@ -34,8 +34,8 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ items, title = 'FAQ' }) 
 
         <p className="mt-8 text-center text-[13px] text-white/50">
           More questions? Email{' '}
-          <a href="mailto:support@ridefx.in" className="text-white underline hover:text-[#d4ff2e]">
-            support@ridefx.in
+          <a href="mailto:support@videofx.in" className="text-white underline hover:text-[#00e5ff]">
+            support@videofx.in
           </a>
         </p>
       </div>

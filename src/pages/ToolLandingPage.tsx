@@ -18,14 +18,14 @@ export const ToolLandingPage: React.FC<ToolLandingPageProps> = ({ slug }) => {
     : `/login?mode=signup&next=${encodeURIComponent(data.studioPath)}`;
 
   return (
-    <main className="bg-black text-white">
+    <main className="bg-[#05070d] text-white">
       {/* Hero */}
       <section className="border-b border-white/10 py-14 sm:py-22">
         <div className="mx-auto max-w-[1320px] px-5">
           <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center">
             <div>
               <div className="flex items-center gap-2.5 mb-4">
-                <span className="h-label text-[#d4ff2e]">{data.eyebrow}</span>
+                <span className="h-label text-[#00e5ff]">{data.eyebrow}</span>
                 {data.badge && (
                   <span className="badge-lime h-label rounded-full px-2.5 py-0.5 text-[9px]">
                     {data.badge}
@@ -74,7 +74,7 @@ export const ToolLandingPage: React.FC<ToolLandingPageProps> = ({ slug }) => {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {data.features.map((feat) => (
               <div key={feat.title} className="card rounded-2xl p-6">
-                <div className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[#d4ff2e]/30 bg-[#d4ff2e]/10 text-[#d4ff2e] mb-4">
+                <div className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[#00e5ff]/30 bg-[#00e5ff]/10 text-[#00e5ff] mb-4">
                   <Check className="h-4 w-4" />
                 </div>
                 <h2 className="h-section text-lg text-white">{feat.title}</h2>
@@ -94,7 +94,7 @@ export const ToolLandingPage: React.FC<ToolLandingPageProps> = ({ slug }) => {
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {data.steps.map((step) => (
               <div key={step.num} className="card rounded-2xl p-6">
-                <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#d4ff2e] mb-4">
+                <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#00e5ff] mb-4">
                   {step.num}
                 </div>
                 <h3 className="h-section text-xl text-white">{step.title}</h3>
@@ -114,7 +114,7 @@ export const ToolLandingPage: React.FC<ToolLandingPageProps> = ({ slug }) => {
               <Link
                 key={preset}
                 to={`${targetHref}${targetHref.includes('?') ? '&' : '?'}preset=${encodeURIComponent(preset)}`}
-                className="rounded-full border border-white/14 bg-white/[0.04] px-4 py-2 text-[13px] text-white/80 hover:border-[#d4ff2e]/50 hover:text-white transition-colors"
+                className="rounded-full border border-white/14 bg-white/[0.04] px-4 py-2 text-[13px] text-white/80 hover:border-[#00e5ff]/50 hover:text-white transition-colors"
               >
                 {preset}
               </Link>

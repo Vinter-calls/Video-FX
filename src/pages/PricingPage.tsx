@@ -5,7 +5,7 @@ import { HOME_FAQS } from '../data/indianData';
 
 export const PricingPage: React.FC = () => {
   return (
-    <main className="bg-black text-white min-h-[80vh]">
+    <main className="bg-[#05070d] text-white min-h-[80vh]">
       <PricingSection showExtendedNotes headingAs="h1" />
       <FaqSection items={HOME_FAQS} />
     </main>

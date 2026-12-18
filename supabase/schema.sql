@@ -1,4 +1,4 @@
--- Ride FX India — Supabase Database & Storage Setup
+-- VideoFX India — Supabase Database & Storage Setup
 -- Run this entire file once in Supabase SQL Editor.
 
 -- 1. User Profiles & Credit Balances

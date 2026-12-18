@@ -14,7 +14,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
       sections: [
         {
           heading: '1. Service Overview',
-          body: 'Ride FX India (ridefx.in) provides AI-powered video and image editing tools tailored for motorcycles, scooters, electric two-wheelers, and passenger vehicles. Users may upload short vertical or landscape clips up to 30 seconds for Background Swap, Bike Swap, Character Swap, and Image Generation.',
+          body: 'VideoFX India (videofx.in) provides AI-powered video and image editing tools tailored for motorcycles, scooters, electric two-wheelers, and passenger vehicles. Users may upload short vertical or landscape clips up to 30 seconds for Background Swap, Bike Swap, Character Swap, and Image Generation.',
         },
         {
           heading: '2. Commercial Rights & Ownership',
@@ -45,7 +45,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
         },
         {
           heading: '3. Contact & Deletion Requests',
-          body: 'Under India’s Digital Personal Data Protection (DPDP) framework, you can request access, correction, or complete deletion of your account and media by emailing support@ridefx.in.',
+          body: 'Under India’s Digital Personal Data Protection (DPDP) framework, you can request access, correction, or complete deletion of your account and media by emailing support@videofx.in.',
         },
       ],
     },
@@ -56,7 +56,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
       sections: [
         {
           heading: '1. Automatic Failed Render Refunds',
-          body: 'If an AI video or image render fails to complete due to a processing error, 100% of the credits deducted for that job are automatically refunded back to your Ride FX India credit balance.',
+          body: 'If an AI video or image render fails to complete due to a processing error, 100% of the credits deducted for that job are automatically refunded back to your VideoFX India credit balance.',
         },
         {
           heading: '2. Final Sales on Completed Renders',
@@ -71,9 +71,9 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
   }[type];
 
   return (
-    <main className="min-h-[75vh] bg-black text-white py-16 sm:py-24">
+    <main className="min-h-[75vh] bg-[#05070d] text-white py-16 sm:py-24">
       <div className="mx-auto max-w-3xl px-5">
-        <div className="h-label text-[#d4ff2e] mb-2">{content.eyebrow}</div>
+        <div className="h-label text-[#00e5ff] mb-2">{content.eyebrow}</div>
         <h1 className="h-display chrome-text text-4xl sm:text-5xl">{content.title}</h1>
         <p className="mt-2 text-[13px] text-white/45">{content.updated}</p>
 
@@ -90,8 +90,8 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
           <Link to="/" className="hover:text-white underline">
             ← Back to Home
           </Link>
-          <a href="mailto:support@ridefx.in" className="hover:text-white underline">
-            support@ridefx.in
+          <a href="mailto:support@videofx.in" className="hover:text-white underline">
+            support@videofx.in
           </a>
         </div>
       </div>

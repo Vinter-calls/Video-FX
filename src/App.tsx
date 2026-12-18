@@ -33,7 +33,7 @@ const AppShell: React.FC = () => {
   const hideChrome = pathname === '/login';
 
   return (
-    <div className="min-h-screen flex flex-col bg-black text-white">
+    <div className="min-h-screen flex flex-col bg-[#05070d] text-white">
       <ScrollManager />
       {!hideChrome && <Navbar />}
       <div className="flex-1">

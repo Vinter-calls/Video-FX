@@ -21,14 +21,15 @@ export const HomePage: React.FC = () => {
     user ? targetPath : `/login?mode=signup&next=${encodeURIComponent(targetPath)}`;
 
   return (
-    <main className="bg-black text-white">
+    <main className="bg-[#05070d] text-white">
       {/* 1. HERO SECTION */}
       <section className="relative overflow-hidden border-b border-white/10">
-        <div className="pointer-events-none absolute -top-40 left-1/4 h-96 w-96 rounded-full bg-[#d4ff2e]/[0.06] blur-[140px]" />
+        <div className="pointer-events-none absolute -top-40 left-1/4 h-96 w-96 rounded-full bg-[#00e5ff]/[0.08] blur-[140px]" />
+        <div className="pointer-events-none absolute -top-24 right-1/4 h-80 w-80 rounded-full bg-[#6366f1]/[0.07] blur-[140px]" />
         <div className="mx-auto max-w-[1320px] px-5 py-12 sm:py-20 lg:py-24">
           <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center">
             <div>
-              <div className="h-label text-[#d4ff2e] mb-4">BACKGROUND SWAP</div>
+              <div className="h-label text-[#00e5ff] mb-4">BACKGROUND SWAP</div>
               <h1 className="h-display chrome-text text-[2.5rem] sm:text-7xl">
                 RIDE ANYWHERE.
               </h1>
@@ -54,15 +55,15 @@ export const HomePage: React.FC = () => {
 
               <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-white/60">
                 <span className="inline-flex items-center gap-1.5">
-                  <Check className="h-4 w-4 text-[#d4ff2e]" />
+                  <Check className="h-4 w-4 text-[#00e5ff]" />
                   Clips up to 30 seconds
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <Check className="h-4 w-4 text-[#d4ff2e]" />
+                  <Check className="h-4 w-4 text-[#00e5ff]" />
                   HD or Full HD
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <Check className="h-4 w-4 text-[#d4ff2e]" />
+                  <Check className="h-4 w-4 text-[#00e5ff]" />
                   Failed renders refunded
                 </span>
               </div>
@@ -202,7 +203,7 @@ export const HomePage: React.FC = () => {
                 SAME CLIP. DIFFERENT BIKE.
               </h2>
               <p className="mt-5 max-w-xl text-[15px] sm:text-[17px] leading-relaxed text-white/65">
-                Add one photo of the superbike or custom build you want. Ride FX drops it into your clip and keeps the exact camera move, dusk lighting and paddock spot.
+                Add one photo of the superbike or custom build you want. VideoFX drops it into your clip and keeps the exact camera move, dusk lighting and paddock spot.
               </p>
               <div className="mt-7">
                 <Link
@@ -233,7 +234,7 @@ export const HomePage: React.FC = () => {
         <div className="mx-auto max-w-[1320px] px-5">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:items-center">
             <div className="order-2 lg:order-1">
-              <div className="relative mx-auto max-w-[440px] aspect-[4/5] overflow-hidden rounded-2xl border border-white/15 bg-[#0d0d0e]">
+              <div className="relative mx-auto max-w-[440px] aspect-[4/5] overflow-hidden rounded-2xl border border-white/15 bg-[#0b101b]">
                 <img
                   src="/media/scene-thar-dunes.jpg"
                   alt="Thar desert highway generated backdrop"
@@ -243,13 +244,13 @@ export const HomePage: React.FC = () => {
 
                 <div className="absolute top-3.5 left-3.5">
                   <span className="glass inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-medium text-white">
-                    <Sparkles className="h-3 w-3 text-[#d4ff2e]" />
+                    <Sparkles className="h-3 w-3 text-[#00e5ff]" />
                     Image Generator
                   </span>
                 </div>
 
                 <div className="absolute inset-x-3.5 bottom-3.5 glass rounded-xl p-3.5">
-                  <div className="h-label text-[9px] text-[#d4ff2e] mb-1">PROMPT</div>
+                  <div className="h-label text-[9px] text-[#00e5ff] mb-1">PROMPT</div>
                   <p className="text-[12.5px] leading-snug text-white/90">
                     “{SAMPLE_PROMPTS[promptIdx]}”
                   </p>
@@ -313,7 +314,7 @@ export const HomePage: React.FC = () => {
 
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             <div className="card rounded-2xl p-6 sm:p-7">
-              <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#d4ff2e] mb-5">
+              <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#00e5ff] mb-5">
                 1
               </div>
               <h3 className="h-section text-xl text-white">Add your clip</h3>
@@ -323,7 +324,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="card rounded-2xl p-6 sm:p-7">
-              <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#d4ff2e] mb-5">
+              <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#00e5ff] mb-5">
                 2
               </div>
               <h3 className="h-section text-xl text-white">Add your photos</h3>
@@ -333,7 +334,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="card rounded-2xl p-6 sm:p-7">
-              <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#d4ff2e] mb-5">
+              <div className="h-label inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] text-[#00e5ff] mb-5">
                 3
               </div>
               <h3 className="h-section text-xl text-white">Generate</h3>

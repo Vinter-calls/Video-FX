@@ -15,13 +15,13 @@ export const Logo: React.FC<LogoProps> = ({ size = 'sm', showIndiaTag = true }) 
         <span
           className={`h-display chrome-text tracking-[-0.04em] leading-none italic ${textSize}`}
           style={{
-            filter: 'drop-shadow(0 2px 10px rgba(255,255,255,0.16))',
+            filter: 'drop-shadow(0 2px 12px rgba(0,229,255,0.22))',
           }}
         >
-          RIDE<span className="ml-[2px]">FX</span>
+          VIDEO<span className="text-[#00e5ff] not-italic ml-[1px]">FX</span>
         </span>
         {showIndiaTag && (
-          <span className="ml-1.5 inline-flex items-center gap-1 rounded-[4px] border border-white/15 bg-white/[0.06] px-1.5 py-[2px] text-[9px] font-bold tracking-[0.14em] text-white/85 uppercase">
+          <span className="ml-1.5 inline-flex items-center gap-1 rounded-[4px] border border-cyan-300/25 bg-cyan-400/[0.08] px-1.5 py-[2px] text-[9px] font-bold tracking-[0.14em] text-cyan-100 uppercase">
             <span className="flex h-[7px] w-[10px] flex-col overflow-hidden rounded-[1px]">
               <span className="h-1/3 w-full bg-[#FF9933]" />
               <span className="h-1/3 w-full bg-white" />

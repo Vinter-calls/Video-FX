@@ -322,7 +322,7 @@ export const TOOL_PAGES: Record<ToolLandingData['slug'], ToolLandingData> = {
     eyebrow: 'BIKE SWAP',
     headline: 'SAME CLIP. DREAM SUPERBIKE.',
     subheadline:
-      'Upload one photo of your dream machine — from a Ducati Panigale to a classic Continental GT 650 — and Ride FX swaps it right into your existing video with matching light and camera movement.',
+      'Upload one photo of your dream machine — from a Ducati Panigale to a classic Continental GT 650 — and VideoFX swaps it right into your existing video with matching light and camera movement.',
     ctaLabel: 'TRY BIKE SWAP',
     studioPath: '/app/bike-swap',
     beforeImage: '/media/bikeswap-before.jpg',
@@ -456,7 +456,7 @@ export const TOOL_PAGES: Record<ToolLandingData['slug'], ToolLandingData> = {
       },
       {
         q: 'Can I upload my own character image instead of presets?',
-        a: 'Yes! Upload any character portrait or custom outfit concept and Ride FX matches your pose.',
+        a: 'Yes! Upload any character portrait or custom outfit concept and VideoFX matches your pose.',
       },
       {
         q: 'Does it keep my actual motorcycle untouched?',

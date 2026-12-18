@@ -4,9 +4,9 @@ import { ArrowRight, Sparkles } from 'lucide-react';
 
 export const PromotionsPage: React.FC = () => {
   return (
-    <main className="min-h-[75vh] bg-black text-white py-16 sm:py-24">
+    <main className="min-h-[75vh] bg-[#05070d] text-white py-16 sm:py-24">
       <div className="mx-auto max-w-3xl px-5">
-        <div className="h-label text-[#d4ff2e] mb-3">PROMOTIONS</div>
+        <div className="h-label text-[#00e5ff] mb-3">PROMOTIONS</div>
         <h1 className="h-display chrome-text text-4xl sm:text-6xl">
           INDIA LAUNCH &amp; OFFERS
         </h1>

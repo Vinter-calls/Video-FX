@@ -1,4 +1,4 @@
-# Ride FX India — Vercel + Supabase + Razorpay + AI Setup Guide
+# VideoFX India — Vercel + Supabase + Razorpay + AI Setup Guide
 
 This repository already contains both the **React/Vite frontend (`src/`)** and the **Vercel Serverless API backend (`api/`)**, plus the complete **Supabase Postgres + Storage SQL schema (`supabase/schema.sql`)**.
 
@@ -17,7 +17,7 @@ When `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are **unset**, the fronten
    - Project URL → `SUPABASE_URL` and `VITE_SUPABASE_URL`
    - `anon` public key → `VITE_SUPABASE_ANON_KEY`
    - `service_role` secret key → `SUPABASE_SERVICE_ROLE_KEY` *(never prefix with `VITE_`!)*
-4. In **Authentication → URL Configuration**, add your Vercel domain (e.g., `https://ridefx.in` or `https://your-app.vercel.app`) to **Site URL** and **Redirect URLs**.
+4. In **Authentication → URL Configuration**, add your Vercel domain (e.g., `https://videofx.in` or `https://your-app.vercel.app`) to **Site URL** and **Redirect URLs**.
 
 ---
 
@@ -45,5 +45,5 @@ When `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are **unset**, the fronten
 1. Push this repo to GitHub/GitLab/Bitbucket and import it in [Vercel](https://vercel.com/).
 2. Vercel auto-detects `vercel.json` (static Vite SPA + `/api/*` serverless functions).
 3. Add every variable from `.env.example` in **Vercel Project Settings → Environment Variables**.
-4. Set `PUBLIC_APP_URL` to your deployed URL (e.g., `https://ridefx.in`) so `fal.ai` render webhooks reach `/api/webhooks/render`.
+4. Set `PUBLIC_APP_URL` to your deployed URL (e.g., `https://videofx.in`) so `fal.ai` render webhooks reach `/api/webhooks/render`.
 5. Click **Deploy**, then test `/api/health` in your browser — all 4 flags (`supabase`, `geminiNanoBanana`, `falVideo`, `razorpay`) should read `true`.

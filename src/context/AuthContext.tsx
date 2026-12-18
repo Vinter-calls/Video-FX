@@ -24,7 +24,7 @@ interface AuthContextValue {
   spendCredits: (amount: number) => boolean;
 }
 
-const STORAGE_KEY = 'ridefx_india_session_v1';
+const STORAGE_KEY = 'videofx_india_session_v1';
 
 const AuthContext = createContext<AuthContextValue | null>(null);
 
@@ -132,7 +132,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const login = (email: string, name?: string) => {
     if (isSupabaseConfigured) return;
-    const cleanEmail = email.trim() || 'rider@ridefx.in';
+    const cleanEmail = email.trim() || 'rider@videofx.in';
     const derivedName = name?.trim() || cleanEmail.split('@')[0] || 'Rider';
     setUser((prev) =>
       prev && prev.email === cleanEmail
@@ -194,7 +194,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setUser((prev) => {
       if (!prev) {
         return {
-          email: 'creator@ridefx.in',
+          email: 'creator@videofx.in',
           name: 'Indian Rider',
           plan,
           credits: addedCredits,
@@ -221,7 +221,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     if (user && user.credits < amount) return false;
     setUser((prev) => {
       const base: UserSession = prev ?? {
-        email: 'demo.rider@ridefx.in',
+        email: 'demo.rider@videofx.in',
         name: 'Demo Rider',
         plan: 'rider',
         credits: 120,

@@ -36,7 +36,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     body: JSON.stringify({
       amount: catalogItem.amountPaise,
       currency: 'INR',
-      receipt: `rfx_${ctx.user.id.slice(0, 8)}_${Date.now()}`,
+      receipt: `vfx_${ctx.user.id.slice(0, 8)}_${Date.now()}`,
       notes: {
         user_id: ctx.user.id,
         item_type: catalogItem.itemType,

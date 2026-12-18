@@ -4,11 +4,11 @@ import { Logo } from './Logo';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="border-t border-white/10 bg-black">
+    <footer className="border-t border-white/10 bg-[#05070d]">
       <div className="mx-auto max-w-[1320px] px-5 py-14 sm:py-16">
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
           <div className="space-y-4">
-            <Link to="/" aria-label="Ride FX India">
+            <Link to="/" aria-label="VideoFX India">
               <Logo size="lg" />
             </Link>
             <p className="max-w-xs text-[13px] leading-relaxed text-white/55">
@@ -71,7 +71,7 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <a href="mailto:support@ridefx.in" className="hover:text-white transition-colors">
+                <a href="mailto:support@videofx.in" className="hover:text-white transition-colors">
                   Contact
                 </a>
               </li>
@@ -95,12 +95,12 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="mt-12 border-t border-white/10 pt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-[12px] text-white/45">
-          <div>© 2026 Ride FX India. All rights reserved.</div>
+          <div>© 2026 VideoFX India. All rights reserved.</div>
           <div>Made for Indian riders.</div>
         </div>
 
         <p className="mt-4 text-[11px] leading-relaxed text-white/35 max-w-3xl">
-          Ride FX India uses AI to generate videos and pictures. Results may vary depending on source clip lighting and clarity, and we cannot guarantee a perfect result every time. Failed renders are refunded automatically. See our{' '}
+          VideoFX India uses AI to generate videos and pictures. Results may vary depending on source clip lighting and clarity, and we cannot guarantee a perfect result every time. Failed renders are refunded automatically. See our{' '}
           <Link to="/terms" className="underline hover:text-white/60">
             Terms
           </Link>

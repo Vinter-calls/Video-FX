@@ -310,13 +310,13 @@ export const StudioPage: React.FC = () => {
   };
 
   return (
-    <main className="min-h-[85vh] bg-black text-white py-8 sm:py-12">
+    <main className="min-h-[85vh] bg-[#05070d] text-white py-8 sm:py-12">
       <div className="mx-auto max-w-[1320px] px-5">
         {/* Top Studio Switcher */}
         <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10">
           <div>
-            <div className="h-label text-[#d4ff2e] mb-1">
-              RIDE FX INDIA · {isLiveBackend ? 'LIVE CLOUD STUDIO' : 'WEB STUDIO PREVIEW'}
+            <div className="h-label text-[#00e5ff] mb-1">
+              VIDEOFX INDIA · {isLiveBackend ? 'LIVE CLOUD STUDIO' : 'WEB STUDIO PREVIEW'}
             </div>
             <h1 className="h-section text-2xl sm:text-3xl text-white">{meta.title}</h1>
             <p className="text-[13px] text-white/55 mt-1">{meta.subtitle}</p>
@@ -360,8 +360,8 @@ export const StudioPage: React.FC = () => {
                       onClick={() => setVehicleType(v)}
                       className={`h-10 rounded-xl border text-[12px] font-medium uppercase tracking-wider cursor-pointer transition-colors ${
                         vehicleType === v
-                          ? 'border-[#d4ff2e] bg-[#d4ff2e]/12 text-[#ecff8a]'
-                          : 'border-white/12 bg-black/50 text-white/60 hover:text-white'
+                          ? 'border-[#00e5ff] bg-[#00e5ff]/12 text-[#a5f3fc]'
+                          : 'border-white/12 bg-[#05070d]/70 text-white/60 hover:text-white'
                       }`}
                     >
                       {v === 'bike' ? 'Bike / Scooter / EV' : 'Car / Thar / SUV'}
@@ -374,9 +374,9 @@ export const StudioPage: React.FC = () => {
             {activeTool !== 'image-generator' && (
               <div className="space-y-3">
                 <div className="h-label text-[10px] text-white/50">1. CLIP INPUT (4–30 SEC)</div>
-                <label className="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-dashed border-white/20 bg-black/60 p-4 hover:border-[#d4ff2e]/50 transition-colors">
+                <label className="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-dashed border-white/20 bg-[#05070d]/70 p-4 hover:border-[#00e5ff]/50 transition-colors">
                   <div className="flex items-center gap-3">
-                    <div className="h-10 w-10 rounded-lg bg-white/[0.06] flex items-center justify-center text-[#d4ff2e]">
+                    <div className="h-10 w-10 rounded-lg bg-white/[0.06] flex items-center justify-center text-[#00e5ff]">
                       <Film className="h-5 w-5" />
                     </div>
                     <div>
@@ -411,7 +411,7 @@ export const StudioPage: React.FC = () => {
                   <span className="text-[12px] text-white/70">
                     {refFile ? `Reference photo: ${refFile.name}` : 'Optional: upload custom scene / target bike photo'}
                   </span>
-                  <span className="text-[11px] text-[#d4ff2e] underline shrink-0">
+                  <span className="text-[11px] text-[#00e5ff] underline shrink-0">
                     {refFile ? 'Replace' : 'Add photo'}
                   </span>
                   <input
@@ -444,7 +444,7 @@ export const StudioPage: React.FC = () => {
                     }}
                     className={`rounded-full px-3 py-1.5 text-[12px] transition-colors cursor-pointer ${
                       selectedPreset === preset
-                        ? 'bg-[#d4ff2e] text-black font-semibold'
+                        ? 'bg-[#00e5ff] text-[#020617] font-semibold'
                         : 'border border-white/12 bg-white/[0.03] text-white/70 hover:border-white/30'
                     }`}
                   >
@@ -467,7 +467,7 @@ export const StudioPage: React.FC = () => {
                     max={30}
                     value={duration}
                     onChange={(e) => setDuration(Number(e.target.value))}
-                    className="w-full accent-[#d4ff2e] cursor-pointer"
+                    className="w-full accent-[#00e5ff] cursor-pointer"
                   />
                   <div className="flex justify-between text-[10px] text-white/40 mt-1">
                     <span>4s</span>
@@ -484,8 +484,8 @@ export const StudioPage: React.FC = () => {
                       onClick={() => setResolution('hd')}
                       className={`h-10 rounded-xl border text-[12px] font-medium cursor-pointer ${
                         resolution === 'hd'
-                          ? 'border-[#d4ff2e] bg-[#d4ff2e]/12 text-[#ecff8a]'
-                          : 'border-white/12 bg-black/50 text-white/60'
+                          ? 'border-[#00e5ff] bg-[#00e5ff]/12 text-[#a5f3fc]'
+                          : 'border-white/12 bg-[#05070d]/70 text-white/60'
                       }`}
                     >
                       HD (720p)
@@ -495,8 +495,8 @@ export const StudioPage: React.FC = () => {
                       onClick={() => setResolution('fullhd')}
                       className={`h-10 rounded-xl border text-[12px] font-medium cursor-pointer ${
                         resolution === 'fullhd'
-                          ? 'border-[#d4ff2e] bg-[#d4ff2e]/12 text-[#ecff8a]'
-                          : 'border-white/12 bg-black/50 text-white/60'
+                          ? 'border-[#00e5ff] bg-[#00e5ff]/12 text-[#a5f3fc]'
+                          : 'border-white/12 bg-[#05070d]/70 text-white/60'
                       }`}
                     >
                       Full HD
@@ -516,7 +516,7 @@ export const StudioPage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setExtraDetails((v) => !v)}
-                    className="text-[11px] text-[#d4ff2e] underline cursor-pointer"
+                    className="text-[11px] text-[#00e5ff] underline cursor-pointer"
                   >
                     {extraDetails ? 'Hide prompt' : 'Turn on'}
                   </button>
@@ -528,13 +528,13 @@ export const StudioPage: React.FC = () => {
                   rows={3}
                   value={prompt}
                   onChange={(e) => setPrompt(e.target.value)}
-                  className="w-full rounded-xl border border-white/15 bg-black/70 p-3 text-[13px] text-white outline-none focus:border-[#d4ff2e]/60"
+                  className="w-full rounded-xl border border-white/15 bg-[#05070d]/80 p-3 text-[13px] text-white outline-none focus:border-[#00e5ff]/60"
                 />
               )}
             </div>
 
             {statusLabel && (
-              <div className="rounded-xl border border-[#d4ff2e]/30 bg-[#d4ff2e]/10 px-4 py-2.5 text-[12.5px] text-[#ecff8a]">
+              <div className="rounded-xl border border-[#00e5ff]/30 bg-[#00e5ff]/10 px-4 py-2.5 text-[12.5px] text-[#a5f3fc]">
                 {statusLabel}
               </div>
             )}
@@ -589,9 +589,9 @@ export const StudioPage: React.FC = () => {
             <div className="flex items-center justify-between mb-4">
               <div className="inline-flex items-center gap-2 text-[12px] text-white/75">
                 {activeTool === 'image-generator' ? (
-                  <ImageIcon className="h-4 w-4 text-[#d4ff2e]" />
+                  <ImageIcon className="h-4 w-4 text-[#00e5ff]" />
                 ) : (
-                  <Film className="h-4 w-4 text-[#d4ff2e]" />
+                  <Film className="h-4 w-4 text-[#00e5ff]" />
                 )}
                 <span>Preview Output · {selectedPreset}</span>
               </div>
@@ -614,7 +614,7 @@ export const StudioPage: React.FC = () => {
                   <span className="text-[11px] text-white/80 line-clamp-1">{selectedPreset}</span>
                   <a
                     href={liveOutputUrl || '/media/scene-thar-dunes.jpg'}
-                    download="ridefx-india-scene.jpg"
+                    download="videofx-india-scene.jpg"
                     className="chrome rounded-lg px-2.5 h-7 inline-flex items-center gap-1 text-[10px] font-display-btn shrink-0"
                   >
                     <Download className="h-3 w-3" /> Save
@@ -638,7 +638,7 @@ export const StudioPage: React.FC = () => {
             )}
 
             {renderDone && (
-              <div className="mt-5 rounded-xl border border-[#d4ff2e]/30 bg-[#d4ff2e]/[0.06] p-3.5 flex items-center justify-between gap-3">
+              <div className="mt-5 rounded-xl border border-[#00e5ff]/30 bg-[#00e5ff]/[0.06] p-3.5 flex items-center justify-between gap-3">
                 <div className="text-[12px] text-white/85">
                   {liveOutputUrl
                     ? 'AI render complete! Watermark-free export ready.'
@@ -646,7 +646,7 @@ export const StudioPage: React.FC = () => {
                 </div>
                 <a
                   href={afterImg}
-                  download={`ridefx-india-${activeTool}`}
+                  download={`videofx-india-${activeTool}`}
                   className="btn-lime rounded-lg px-3.5 h-8 inline-flex items-center gap-1.5 text-[10px] font-display-btn shrink-0"
                 >
                   <Download className="h-3.5 w-3.5" /> Download
